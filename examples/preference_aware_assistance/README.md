@@ -18,3 +18,5 @@ The policy only suppresses or permits a recommendation; it cannot perform an
 external action. The example does not alter the core gate or benchmarks.
 Actual GPM trace integration and independent evaluation remain necessary.
 AI-assisted code; tests are provided but execution has not been verified.
+
+A personal experience assistant such as [LifeCanvas OS](https://github.com/suhasagg/LifeCanvas-OS) could consume recommendation decisions through a future adapter. It is independently maintained by the contributor and is not required for this example. No live interoperability is claimed.
